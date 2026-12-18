@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kontrapunkt — program egzaminacyjny | Händel · Chopin</title>
+  <meta name="description" content="Sarabanda d-moll Händla i XVI Etiuda Chopina — program egzaminu muzycznego w dwóch kontrastujących głosach. Zobacz program, zestaw kontrastów, interaktywny puls i wydrukuj kartę programu.">
+  <meta name="theme-color" content="#14110f">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Kontrapunkt">
+  <meta property="og:title" content="Kontrapunkt — Händel × Chopin">
+  <meta property="og:description" content="Sarabanda d-moll i XVI Etiuda. Dwa głosy. Jeden wieczór. Program egzaminacyjny w kreatywnej odsłonie.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kontrapunkt — Sarabanda d-moll Händla i XVI Etiuda Chopina, dwa głosy programu egzaminacyjnego.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="assets/fonts/cormorant-italic-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#program">Przejdź od razu do programu</a>
+
+  <!-- Wersja do druku (nagłówek strony) -->
+  <div class="print-only print-head" aria-hidden="true">
+    <p class="print-head__brand">Kontrapunkt</p>
+    <div class="print-head__meta">
+      <span>Program egzaminacyjny</span>
+      <span>Händel · Chopin</span>
+    </div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- Nagłówek -->
+  <header class="site-head" id="site-head">
+    <div class="site-head__inner">
+      <a class="brand" href="#start" aria-label="Kontrapunkt — wróć na początek">
+        <span class="brand__mark" aria-hidden="true">&amp;</span>
+        <span class="brand__text">
+          <span class="brand__name">Kontrapunkt</span>
+          <span class="brand__sub">program egzaminacyjny</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Nawigacja główna">
+        <a href="#program">Program</a>
+        <a href="#kontrast">Kontrast</a>
+        <a href="#puls">Puls</a>
+        <a href="#manifest">Notatki</a>
+        <button class="site-nav__print" type="button" data-print aria-label="Wydrukuj program">Drukuj <span aria-hidden="true">↗</span></button>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="nav-toggle__label">Menu</span>
+        <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="start" aria-labelledby="hero-title">
+      <h1 class="visually-hidden" id="hero-title">Kontrapunkt — program egzaminacyjny: Sarabanda d-moll Georga Friedricha Händla i XVI Etiuda Fryderyka Chopina</h1>
+
+      <!-- Głos I: Händel -->
+      <div class="hero__panel hero__panel--handel">
+
+        <div class="hero__panel-top">
+          <span>Utwór I</span>
+          <span>Barok · ok. 1705</span>
+        </div>
+
+        <div class="hero__title-wrap">
+          <p class="hero__title hero__title--serif" aria-hidden="true"><span>Sarabanda</span></p>
+          <p class="hero__key"><span class="key-pill">d-moll</span><span>HWV 437</span></p>
+        </div>
+
+        <div class="hero__panel-bottom">
+          <p class="hero__composer"><span>Kompozytor</span>Georg Friedrich<br><strong>Händel</strong></p>
+          <p class="hero__note">z IV Suity klawesynowej<br>pierwotnie na klawesyn</p>
+        </div>
+
+        <div class="hero__staff-band" aria-hidden="true"></div>
+      </div>
+
+      <!-- Głos II: Chopin -->
+      <div class="hero__panel hero__panel--chopin">
+        <svg class="hero__score" viewBox="0 0 760 560" fill="none" aria-hidden="true">
+          <g transform="rotate(-13 380 280) translate(-70 62)">
+            <g class="score__staff" stroke="currentColor" stroke-width="1.2">
+              <path d="M0 190H900M0 204H900M0 218H900M0 232H900M0 246H900"/>
+            </g>
+            <g class="score__notes" fill="currentColor">
+              <ellipse cx="78" cy="232" rx="10" ry="7" transform="rotate(-20 78 232)"/>
+              <rect x="86" y="174" width="3" height="59" rx="1.5"/>
+              <ellipse cx="122" cy="218" rx="10" ry="7" transform="rotate(-20 122 218)"/>
+              <rect x="130" y="160" width="3" height="59" rx="1.5"/>
+              <ellipse cx="166" cy="204" rx="10" ry="7" transform="rotate(-20 166 204)"/>
+              <rect x="174" y="146" width="3" height="59" rx="1.5"/>
+              <ellipse cx="210" cy="218" rx="10" ry="7" transform="rotate(-20 210 218)"/>
+              <rect x="218" y="160" width="3" height="59" rx="1.5"/>
+              <path d="M87 176L219 162v10L87 186z"/>
+              <ellipse cx="292" cy="204" rx="10" ry="7" transform="rotate(-20 292 204)"/>
+              <rect x="300" y="146" width="3" height="59" rx="1.5"/>
+              <path d="M303 148c16 8 26 22 22 42" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/>
+              <ellipse cx="388" cy="232" rx="10" ry="7" transform="rotate(-20 388 232)"/>
+              <rect x="396" y="178" width="3" height="55" rx="1.5"/>
+              <ellipse cx="428" cy="218" rx="10" ry="7" transform="rotate(-20 428 218)"/>
+              <rect x="436" y="164" width="3" height="55" rx="1.5"/>
+              <ellipse cx="468" cy="204" rx="10" ry="7" transform="rotate(-20 468 204)"/>
+              <rect x="476" y="150" width="3" height="55" rx="1.5"/>
+              <ellipse cx="508" cy="218" rx="10" ry="7" transform="rotate(-20 508 218)"/>
+              <rect x="516" y="164" width="3" height="55" rx="1.5"/>
+              <ellipse cx="548" cy="232" rx="10" ry="7" transform="rotate(-20 548 232)"/>
+              <rect x="556" y="178" width="3" height="55" rx="1.5"/>
+              <path d="M397 180L557 180v9L397 189zM397 191L557 191v9L397 200z"/>
+              <ellipse cx="640" cy="204" rx="10" ry="7" transform="rotate(-20 640 204)"/>
+              <rect x="648" y="146" width="3" height="59" rx="1.5"/>
+              <path d="M651 148c16 8 26 22 22 42" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none"/>
+            </g>
+          </g>
+        </svg>
+
+        <div class="hero__panel-top">
+          <span>Utwór II</span>
+          <span>Romantyzm</span>
+        </div>
+
+        <div class="hero__title-wrap hero__title-wrap--chopin">
+          <p class="hero__roman" aria-hidden="true">XVI</p>
+          <p class="hero__title hero__title--sans" aria-hidden="true">Etiuda</p>
+        </div>
+
+        <div class="hero__panel-bottom">
+          <p class="hero__composer hero__composer--sans"><span>Kompozytor</span>Fryderyk<br><strong>Chopin</strong></p>
+          <p class="hero__note">etiuda koncertowa<br>na fortepian</p>
+        </div>
+      </div>
+
+      <!-- Pieczęć na styku -->
+      <div class="hero__seal" aria-hidden="true">
+        <span class="seal__core">&amp;</span>
+      </div>
+    </section>
+
+    <!-- Pasek przewijany -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>od ciszy do ognia</span><i class="star">·</i>
+          <span class="outline">Sarabanda d-moll</span><i class="star">·</i>
+          <span>XVI Etiuda</span><i class="star">·</i>
+          <span class="outline">Händel × Chopin</span><i class="star">·</i>
+          <span>dwa głosy · jeden wieczór</span><i class="star">·</i>
+        </div>
+        <div class="marquee__group">
+          <span>od ciszy do ognia</span><i class="star">·</i>
+          <span class="outline">Sarabanda d-moll</span><i class="star">·</i>
+          <span>XVI Etiuda</span><i class="star">·</i>
+          <span class="outline">Händel × Chopin</span><i class="star">·</i>
+          <span>dwa głosy · jeden wieczór</span><i class="star">·</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- IDEA -->
+    <section class="intro section" id="idea" aria-labelledby="idea-title">
+      <div class="wrap intro__grid">
+        <aside class="side-label" aria-hidden="true">
+          <span class="side-label__num">01</span>
+          <span class="side-label__line"></span>
+          <span class="side-label__text">Idea</span>
+        </aside>
+
+        <div class="intro__content">
+          <h2 class="intro__lead reveal" id="idea-title">Najpierw <em>ciężar ciszy</em>.<br>Potem <em>ogień ruchu</em>.</h2>
+          <div class="intro__cols">
+            <p class="reveal">Sarabanda Händla jest jak powolny oddech: dostojny taniec, w którym każdy dźwięk ma swoje miejsce, a cisza między dźwiękami również należy do muzyki. XVI Etiuda Chopina działa jak uderzenie gorąca — technika zamienia się w emocję, a palce muszą nadążyć za wyobraźnią.</p>
+            <p class="reveal" style="--delay:.12s">Zestawiam je nie po to, aby się wzajemnie znosiły, ale aby rozmawiały. To kontrapunkt dwóch epok: porządku i swobody, skupienia i pędu, cienia i płomienia. Dwa głosy, które — choć brzmią inaczej — opowiadają tę samą historię o napięciu.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap duet-wrap" aria-hidden="true">
+        <svg class="duet" viewBox="0 0 1200 170" preserveAspectRatio="none">
+          <path class="duet__slow" pathLength="1" d="M0 95 C 70 45, 130 45, 200 95 S 330 145, 400 95 S 530 45, 600 95 S 730 145, 800 95 S 930 45, 1000 95 S 1130 145, 1200 95"/>
+          <path class="duet__fast" pathLength="1" d="M0 70 L30 128 L60 88 L90 114 L120 70 L150 128 L180 88 L210 114 L240 70 L270 128 L300 88 L330 114 L360 70 L390 128 L420 88 L450 114 L480 70 L510 128 L540 88 L570 114 L600 70 L630 128 L660 88 L690 114 L720 70 L750 128 L780 88 L810 114 L840 70 L870 128 L900 88 L930 114 L960 70 L990 128 L1020 88 L1050 114 L1080 70 L1110 128 L1140 88 L1170 114 L1200 70"/>
+        </svg>
+        <div class="duet__legend">
+          <span><i class="dot dot--gold"></i>głos I — Händel</span>
+          <span><i class="dot dot--red"></i>głos II — Chopin</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAM -->
+    <section class="program section" id="program" tabindex="-1" aria-labelledby="program-title">
+      <div class="wrap">
+        <header class="section-head">
+          <aside class="side-label" aria-hidden="true">
+            <span class="side-label__num">02</span>
+            <span class="side-label__line"></span>
+            <span class="side-label__text">Program</span>
+          </aside>
+          <div class="section-head__main">
+            <div>
+              <p class="eyebrow">Repertuar</p>
+              <h2 class="section-title" id="program-title">Dwa utwory,<br><em>dwie temperatury</em></h2>
+            </div>
+            <p class="section-desc">Jeden program, dwa zupełnie różne światy. Händel zaprasza do skupienia, Chopin zabiera w pęd. Poniżej — co dokładnie zabrzmi i co warto o tym wiedzieć.</p>
+          </div>
+        </header>
+
+        <!-- Utwór I -->
+        <article class="piece piece--handel" aria-labelledby="piece-handel-title">
+          <div class="piece__visual piece__visual--handel" aria-hidden="true">
+            <div class="visual__meta"><span>Utwór I</span><span>3/2 · HWV 437</span></div>
+            <span class="visual__numeral">I</span>
+            <svg class="visual__arches" viewBox="0 0 420 520" fill="none">
+              <g stroke="currentColor" stroke-width="1.2">
+                <path d="M18 520V270a192 192 0 0 1 384 0v250"/>
+                <path d="M48 520V274a162 162 0 0 1 324 0v246" opacity=".7"/>
+                <path d="M78 520V280a132 132 0 0 1 264 0v240" opacity=".55"/>
+                <path d="M110 520V286a100 100 0 0 1 200 0v234" opacity=".42"/>
+                <path d="M18 338a192 192 0 0 1 384 0" stroke-dasharray="2 9" stroke-linecap="round" opacity=".8"/>
+                <path d="M210 16l8 18 19 8-19 8-8 19-8-19-19-8 19-8z" fill="currentColor" stroke="none"/>
+                <circle cx="210" cy="330" r="5" fill="currentColor" stroke="none"/>
+                <path d="M0 492c44-18 82-18 124 0s82 18 126 0 84-18 170 0" stroke-linecap="round" opacity=".55"/>
+              </g>
+            </svg>
+            <div class="visual__caption"><em>Sarabanda</em><span>d-moll</span></div>
+          </div>
+
+          <div class="piece__content">
+            <div class="piece__top">
+              <span class="pill pill--solid">Utwór I</span>
+              <span class="pill">Barok</span>
+            </div>
+            <h3 class="piece__title" id="piece-handel-title">Sarabanda <em>d-moll</em></h3>
+            <p class="piece__composer">Georg Friedrich Händel <span>· HWV 437</span></p>
+            <p class="piece__lede">Dostojny taniec, w którym ciężar brzmienia równoważy lekkość frazy.</p>
+            <p class="piece__text">Sarabanda to dawny taniec hiszpański w wolnym, trójdzielnym metrum — pełen godności, skupienia i pewnej uroczystej powagi. Händel umieścił ją w swojej IV Suicie klawesynowej d-moll, prawdopodobnie jeszcze w czasie hamburskich lat młodości; drukiem suita ukazała się w 1733 roku.</p>
+            <p class="piece__text piece__text--more">To muzyka, która nie potrzebuje pośpiechu. Opiera się na szerokim oddechu, powtarzanych frazach i ciemnej, szlachetnej barwie. Dziś znamy ją nie tylko z klawesynu — świetnie odnajduje się również w opracowaniach instrumentalnych i filmowych.</p>
+
+            <dl class="facts">
+              <div><dt>Epoka</dt><dd>Barok</dd></div>
+              <div><dt>Metrum</dt><dd>3/2</dd></div>
+              <div><dt>Tonacja</dt><dd>d-moll</dd></div>
+              <div><dt>Pierwotnie</dt><dd>klawesyn</dd></div>
+            </dl>
+
+            <div class="piece__verdict">
+              <span>W jednym zdaniu</span>
+              <p>Taniec, który zwalnia, żeby każdy dźwięk zdążył wybrzmieć.</p>
+            </div>
+
+            <a class="text-link" href="https://www.youtube.com/results?search_query=H%C3%A4ndel+Sarabanda+d-moll+HWV+437" target="_blank" rel="noopener noreferrer">Posłuchaj w YouTube <span aria-hidden="true">↗</span><span class="visually-hidden"> (otwiera się w nowej karcie)</span></a>
+          </div>
+        </article>
+
+        <!-- Utwór II -->
+        <article class="piece piece--chopin" aria-labelledby="piece-chopin-title">
+          <div class="piece__visual piece__visual--chopin" aria-hidden="true">
+            <div class="visual__meta"><span>Utwór II</span><span>Fortepian</span></div>
+            <span class="visual__roman">XVI</span>
+            <div class="visual__kinetic">
+              <span style="--h:.34;--i:0"></span><span style="--h:.58;--i:1"></span><span style="--h:.44;--i:2"></span><span style="--h:.78;--i:3"></span>
+              <span style="--h:.52;--i:4"></span><span style="--h:.92;--i:5"></span><span style="--h:.48;--i:6"></span><span style="--h:.68;--i:7"></span>
+              <span style="--h:.38;--i:8"></span><span style="--h:.82;--i:9"></span><span style="--h:.56;--i:10"></span><span style="--h:1;--i:11"></span>
+              <span style="--h:.46;--i:12"></span><span style="--h:.72;--i:13"></span><span style="--h:.36;--i:14"></span><span style="--h:.6;--i:15"></span>
+            </div>
+            <div class="visual__caption"><em>Etiuda</em><span>ogień i precyzja</span></div>
+          </div>
+
+          <div class="piece__content">
+            <div class="piece__top">
+              <span class="pill pill--solid">Utwór II</span>
+              <span class="pill">Romantyzm</span>
+            </div>
+            <h3 class="piece__title piece__title--sans" id="piece-chopin-title"><span class="roman">XVI</span> <span>Etiuda</span></h3>
+            <p class="piece__composer">Fryderyk Chopin <span>· fortepian</span></p>
+            <p class="piece__lede">Wirtuozeria, która nie jest popisem. To sposób mówienia.</p>
+            <p class="piece__text">W etiudach Chopin robi coś, co wcześniej wydawało się niemożliwe: z ćwiczenia technicznego czyni pełnoprawny utwór koncertowy. XVI Etiuda to błysk techniki i opowieść w jednym — wirtuozeria ma sens tylko wtedy, gdy niesie ze sobą napięcie, oddech i charakter.</p>
+            <p class="piece__text piece__text--more">Tam, gdzie Sarabanda zwalnia, etiuda przyspiesza. Każdy przebieg, każdy akcent i każda zmiana barwy budują energię, która musi gdzieś znaleźć ujście. To muzyka precyzji, w której palce liczą się z wyobraźnią.</p>
+
+            <dl class="facts">
+              <div><dt>Epoka</dt><dd>Romantyzm</dd></div>
+              <div><dt>Obsada</dt><dd>fortepian</dd></div>
+              <div><dt>Forma</dt><dd>etiuda koncertowa</dd></div>
+              <div><dt>Charakter</dt><dd>ogień i precyzja</dd></div>
+            </dl>
+
+            <div class="piece__verdict">
+              <span>W jednym zdaniu</span>
+              <p>Iskra, która nie gaśnie, dopóki nie wybrzmi ostatni dźwięk.</p>
+            </div>
+
+            <a class="text-link" href="https://chopin.nifc.pl/pl/chopin/gatunki/9_etiuda" target="_blank" rel="noopener noreferrer">Etiudy Chopina · NIFC <span aria-hidden="true">↗</span><span class="visually-hidden"> (otwiera się w nowej karcie)</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- KONTRAST -->
+    <section class="contrast section" id="kontrast" aria-labelledby="contrast-title">
+      <div class="wrap">
+        <header class="section-head">
+          <aside class="side-label" aria-hidden="true">
+            <span class="side-label__num">03</span>
+            <span class="side-label__line"></span>
+            <span class="side-label__text">Kontrast</span>
+          </aside>
+          <div class="section-head__main">
+            <div>
+              <p class="eyebrow">Dwa bieguny</p>
+              <h2 class="section-title" id="contrast-title">Ten sam wieczór,<br><em>przeciwne bieguny</em></h2>
+            </div>
+            <p class="section-desc">Nie trzeba znać nut, żeby usłyszeć różnicę. Wystarczy zamknąć oczy i porównać pięć rzeczy naraz.</p>
+          </div>
+        </header>
+
+        <div class="spectrum" role="list" aria-label="Porównanie charakteru obu utworów">
+          <div class="spectrum__row reveal" role="listitem">
+            <div class="spectrum__labels">
+              <span class="is-handel">Powściągliwość</span>
+              <span class="spectrum__name">ekspresja</span>
+              <span class="is-chopin">Wybuchowość</span>
+            </div>
+            <div class="spectrum__track" aria-hidden="true">
+              <span class="spectrum__dot spectrum__dot--handel" style="--pos:16%;--delay:.05s"></span>
+              <span class="spectrum__dot spectrum__dot--chopin" style="--pos:84%;--delay:.12s"></span>
+            </div>
+          </div>
+
+          <div class="spectrum__row reveal" role="listitem">
+            <div class="spectrum__labels">
+              <span class="is-handel">Szeroki, taneczny</span>
+              <span class="spectrum__name">puls</span>
+              <span class="is-chopin">Szybki, niecierpliwy</span>
+            </div>
+            <div class="spectrum__track" aria-hidden="true">
+              <span class="spectrum__dot spectrum__dot--handel" style="--pos:20%;--delay:.12s"></span>
+              <span class="spectrum__dot spectrum__dot--chopin" style="--pos:88%;--delay:.19s"></span>
+            </div>
+          </div>
+
+          <div class="spectrum__row reveal" role="listitem">
+            <div class="spectrum__labels">
+              <span class="is-handel">Przejrzysta</span>
+              <span class="spectrum__name">faktura</span>
+              <span class="is-chopin">Gęsta, błyskotliwa</span>
+            </div>
+            <div class="spectrum__track" aria-hidden="true">
+              <span class="spectrum__dot spectrum__dot--handel" style="--pos:24%;--delay:.19s"></span>
+              <span class="spectrum__dot spectrum__dot--chopin" style="--pos:82%;--delay:.26s"></span>
+            </div>
+          </div>
+
+          <div class="spectrum__row reveal" role="listitem">
+            <div class="spectrum__labels">
+              <span class="is-handel">Ciemne złoto</span>
+              <span class="spectrum__name">barwa</span>
+              <span class="is-chopin">Jaskrawy ogień</span>
+            </div>
+            <div class="spectrum__track" aria-hidden="true">
+              <span class="spectrum__dot spectrum__dot--handel" style="--pos:22%;--delay:.26s"></span>
+              <span class="spectrum__dot spectrum__dot--chopin" style="--pos:86%;--delay:.33s"></span>
+            </div>
+          </div>
+
+          <div class="spectrum__row reveal" role="listitem">
+            <div class="spectrum__labels">
+              <span class="is-handel">Trzymane w ryzach</span>
+              <span class="spectrum__name">napięcie</span>
+              <span class="is-chopin">Rośnie do końca</span>
+            </div>
+            <div class="spectrum__track" aria-hidden="true">
+              <span class="spectrum__dot spectrum__dot--handel" style="--pos:26%;--delay:.33s"></span>
+              <span class="spectrum__dot spectrum__dot--chopin" style="--pos:90%;--delay:.40s"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="spectrum__legend" aria-hidden="true">
+          <span><i class="legend-dot legend-dot--circle"></i>Händel</span>
+          <span><i class="legend-dot legend-dot--diamond"></i>Chopin</span>
+          <span class="spectrum__legend-note">umowna skala wrażeń</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PULS -->
+    <section class="pulse section" id="puls" aria-labelledby="pulse-title">
+      <div class="wrap">
+        <header class="section-head">
+          <aside class="side-label" aria-hidden="true">
+            <span class="side-label__num">04</span>
+            <span class="side-label__line"></span>
+            <span class="side-label__text">Puls</span>
+          </aside>
+          <div class="section-head__main">
+            <div>
+              <p class="eyebrow">Zabawa rytmem</p>
+              <h2 class="section-title" id="pulse-title">Najpierw policz.<br><em>Potem poczuj.</em></h2>
+            </div>
+            <p class="section-desc">Dwa krótkie ćwiczenia. Kliknij i posłuchaj, jak inaczej płynie czas w obu światach — najpierw szeroko, potem na pełnym gazie.</p>
+          </div>
+        </header>
+
+        <div class="pulse__grid">
+          <!-- Puls Händla -->
+          <article class="pulse-card pulse-card--handel" data-player="handel">
+            <div class="pulse-card__head">
+              <div>
+                <p class="eyebrow eyebrow--gold">Głos I · Sarabanda</p>
+                <h3 class="pulse-card__title">Szeroki krok</h3>
+              </div>
+              <span class="pulse-card__meter" aria-hidden="true">3/2</span>
+            </div>
+
+            <div class="pulse-stage pulse-stage--handel" aria-hidden="true">
+              <div class="pulse-beats">
+                <span data-beat="1">1</span>
+                <span data-beat="2">2</span>
+                <span data-beat="3">3</span>
+              </div>
+            </div>
+
+            <p class="pulse-card__desc">Trzy uderzenia w takcie, pierwsze wyraźniejsze. Puls, który się nie spieszy — jak sarabanda.</p>
+
+            <div class="pulse-card__controls">
+              <button class="pulse-btn" type="button" data-pulse="handel" aria-pressed="false" aria-label="Włącz puls Sarabandy">
+                <span class="pulse-btn__icon" aria-hidden="true"></span>
+                <span class="pulse-btn__label">Włącz puls</span>
+              </button>
+              <span class="pulse-card__hint">3 uderzenia · ok. 64 BPM</span>
+            </div>
+          </article>
+
+          <!-- Puls Chopina -->
+          <article class="pulse-card pulse-card--chopin" data-player="chopin">
+            <div class="pulse-card__head">
+              <div>
+                <p class="eyebrow">Głos II · Etiuda</p>
+                <h3 class="pulse-card__title">Pełny gaz</h3>
+              </div>
+              <span class="pulse-card__meter" aria-hidden="true">16 ×</span>
+            </div>
+
+            <div class="pulse-stage pulse-stage--chopin" aria-hidden="true">
+              <div class="pulse-steps">
+                <span class="pulse-step" style="--h:.38"></span><span class="pulse-step" style="--h:.62"></span><span class="pulse-step" style="--h:.48"></span><span class="pulse-step" style="--h:.8"></span>
+                <span class="pulse-step" style="--h:.54"></span><span class="pulse-step" style="--h:.92"></span><span class="pulse-step" style="--h:.44"></span><span class="pulse-step" style="--h:.7"></span>
+                <span class="pulse-step" style="--h:.36"></span><span class="pulse-step" style="--h:.84"></span><span class="pulse-step" style="--h:.58"></span><span class="pulse-step" style="--h:1"></span>
+                <span class="pulse-step" style="--h:.46"></span><span class="pulse-step" style="--h:.74"></span><span class="pulse-step" style="--h:.34"></span><span class="pulse-step" style="--h:.6"></span>
+              </div>
+            </div>
+
+            <p class="pulse-card__desc">Szesnaście szesnastek pędzi jedna po drugiej. Puls, który nie zwalnia — jak etiuda w pełnym biegu.</p>
+
+            <div class="pulse-card__controls">
+              <button class="pulse-btn" type="button" data-pulse="chopin" aria-pressed="false" aria-label="Włącz puls Etiudy">
+                <span class="pulse-btn__icon" aria-hidden="true"></span>
+                <span class="pulse-btn__label">Włącz puls</span>
+              </button>
+              <span class="pulse-card__hint">16 szesnastek · ok. 132 BPM</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="pulse__note">
+          <span>Dźwięki powstają na żywo w Twojej przeglądarce. To zabawa rytmem, a nie cytat z utworów.</span>
+          <span>Najlepiej zabrzmi na słuchawkach.</span>
+        </p>
+        <div class="visually-hidden" id="pulse-status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- NOTATKI -->
+    <section class="manifest section" id="manifest" aria-labelledby="manifest-title">
+      <div class="wrap manifest__grid">
+        <aside class="side-label" aria-hidden="true">
+          <span class="side-label__num">05</span>
+          <span class="side-label__line"></span>
+          <span class="side-label__text">Notatki</span>
+        </aside>
+
+        <div>
+          <div class="manifest__quote reveal">
+            <p class="print-only print-label">Notatki wykonawcy</p>
+            <h2 class="manifest__quote-text" id="manifest-title">Sarabanda uczy, że <em>cisza też jest dźwiękiem</em>. Etiuda przypomina, że czasem trzeba ją <em>przerwać</em>.</h2>
+            <p class="manifest__quote-by">— notatka wykonawcy</p>
+          </div>
+
+          <div class="notes">
+            <article class="note reveal">
+              <span class="note__no">01 / Oddech</span>
+              <h3>Nie pędzić</h3>
+              <p>W Sarabandzie pozwalam każdemu taktowi wybrzmieć do końca — nawet wtedy, gdy palce już chcą iść dalej.</p>
+            </article>
+            <article class="note reveal" style="--delay:.1s">
+              <span class="note__no">02 / Precyzja</span>
+              <h3>Szybko ≠ nerwowo</h3>
+              <p>W etiudzie każdy dźwięk ma być równy, a mimo to żywy. Technika ma znikać za muzyką, nie odwrotnie.</p>
+            </article>
+            <article class="note reveal" style="--delay:.2s">
+              <span class="note__no">03 / Napięcie</span>
+              <h3>Kontrast, nie hałas</h3>
+              <p>Siła tego programu nie polega na tym, żeby zagrać głośniej. Polega na tym, żeby zmiana była słyszalna.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAŁ -->
+    <section class="finale" aria-labelledby="finale-title">
+      <span class="finale__ghost" aria-hidden="true">fin.</span>
+      <div class="wrap finale__inner">
+        <p class="eyebrow">Koniec programu</p>
+        <h2 class="finale__title" id="finale-title">Teraz zostaje już tylko <em>zagrać</em>.</h2>
+        <p class="finale__text">Program gotowy. Palce rozgrzane. Do usłyszenia w sali.</p>
+        <div class="finale__actions">
+          <button class="btn btn--ink" type="button" data-print>Wydrukuj program <span aria-hidden="true">↗</span></button>
+          <a class="btn btn--ghost" href="#start">Wróć na początek <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STOPKA -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <a class="brand brand--footer" href="#start" aria-label="Kontrapunkt — wróć na początek">
+        <span class="brand__mark" aria-hidden="true">&amp;</span>
+        <span class="brand__text">
+          <span class="brand__name">Kontrapunkt</span>
+          <span class="brand__sub">program egzaminacyjny</span>
+        </span>
+      </a>
+      <p class="site-footer__meta">
+        <span>Händel · Sarabanda d-moll HWV 437</span>
+        <span>Chopin · XVI Etiuda</span>
+        <span>Rok 2026</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Stopka -->
+
+</body>
+</html>
